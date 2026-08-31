@@ -89,3 +89,15 @@ curl -X POST http://localhost:3000/chat \
            ]
          }'
 ```
+
+## AI Prompt
+
+I am a student completing a technical lab on TT08A Experiencing LLM Chat. I have implemented a streaming AI chat API using ExpressJS as a proxy server and Ollama with the Gemma model.
+
+Based on this code snippet:
+
+
+Please write a concise, professional 3-sentence summary for my GitHub README that explains the architectural role of this code and how it contributes to a "Smart and Secure System."
+
+## Summary
+This implementation adds a chat endpoint to the ExpressJS API that securely forwards user requests to a local Ollama LLM server running the Gemma model and streams AI-generated responses back to the React Native client in real time. By using ExpressJS as a centralized proxy, the architecture separates the frontend from the LLM service, improving scalability, maintainability, and secure communication between system components. This design contributes to a Smart and Secure System by enabling intelligent AI-powered interactions while maintaining a modular architecture that supports centralized request handling and future security enhancements.
